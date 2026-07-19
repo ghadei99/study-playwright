@@ -1,0 +1,26 @@
+{
+  "books": [
+    {
+      "isbn": "9781000000001",
+      "title": "Architecting Test Frameworks",
+      "subTitle": "A field guide",
+      "author": "A. Architect",
+      "publish_date": "2026-01-01T00:00:00.000Z",
+      "publisher": "QA Press",
+      "pages": 320,
+      "description": "A fully mocked book used to prove the UI renders whatever the API returns.",
+      "website": "https://example.com/architecting"
+    },
+    {
+      "isbn": "9781000000002",
+      "title": "Playwright In Practice",
+      "subTitle": "Interception & mocking",
+      "author": "P. Wright",
+      "publish_date": "2026-02-02T00:00:00.000Z",
+      "publisher": "QA Press",
+      "pages": 210,
+      "description": "Second mocked book. Notice neither of these exist on the real site.",
+      "website": "https://example.com/playwright"
+    }
+  ]
+}

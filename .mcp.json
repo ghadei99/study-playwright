@@ -1,0 +1,13 @@
+{
+  "//": "Project-scoped MCP servers for Claude Code. Committed so the whole team shares them. See docs/08-mcp.md.",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+    "demo-bookstore": {
+      "command": "node",
+      "args": ["src/mcp/demo-server.mjs"]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "scenarios": [
+    {
+      "name": "standard user succeeds",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectSuccess": true,
+      "expectedError": null
+    },
+    {
+      "name": "locked out user is blocked",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectSuccess": false,
+      "expectedError": "Sorry, this user has been locked out"
+    },
+    {
+      "name": "wrong password is rejected",
+      "username": "standard_user",
+      "password": "nope",
+      "expectSuccess": false,
+      "expectedError": "Username and password do not match"
+    },
+    {
+      "name": "empty username is rejected",
+      "username": "",
+      "password": "secret_sauce",
+      "expectSuccess": false,
+      "expectedError": "Username is required"
+    }
+  ]
+}
